@@ -2797,8 +2797,8 @@ section,
     text-transform: uppercase;
     transition: all 0.3s ease;
     display: inline-block;
-    margin-top: 250px;
-    margin-left: 50px;
+    margin-top: 275px;
+    margin-left: 75px;
 }
 
 #book-highlight .btn-check-book:hover {
