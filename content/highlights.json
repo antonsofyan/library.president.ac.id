@@ -1,52 +1,52 @@
 [
    {
     "order": 1,
-    "image": "assets/img/Design_and_layout_of_food.png",
-    "url": "https://opac.president.ac.id/index.php?keywords=design+and+layout+food&search=search"
+    "image": "assets/img/XI1.png",
+    "url": "https://opac.president.ac.id/index.php?p=show_detail&id=25352&keywords=xi+jinping"
   },
   {
     "order": 2,
-    "image": "assets/img/jantung.png",
-    "url": "https://opac.president.ac.id/index.php?p=show_detail&id=25124&keywords=jantung"
+    "image": "assets/img/XI2.png",
+    "url": "https://opac.president.ac.id/index.php?p=show_detail&id=25351&keywords=xi+jinping"
   },
   {
     "order": 3,
-    "image": "assets/img/meja.png",
-    "url": "https://opac.president.ac.id/index.php?p=show_detail&id=24867&keywords=meja+keabadian"
+    "image": "assets/img/XI3.png",
+    "url": "https://opac.president.ac.id/index.php?p=show_detail&id=25350&keywords=xi+jinping"
   },
   {
     "order": 4,
-    "image": "assets/img/membuat.png",
-    "url": "https://opac.president.ac.id/index.php?p=show_detail&id=25147&keywords=membuat+kebun"
+    "image": "assets/img/XI4.png",
+    "url": "https://opac.president.ac.id/index.php?p=show_detail&id=25349&keywords=xi+jinping"
   },
   {
     "order": 5,
-    "image": "assets/img/routledge.png",
-    "url": "https://opac.president.ac.id/index.php?p=show_detail&id=24858&keywords=routledge"
+    "image": "assets/img/XI5.png",
+    "url": "https://opac.president.ac.id/index.php?p=show_detail&id=25348&keywords=xi+jinping"
   },
   {
     "order": 6,
-    "image": "assets/img/sapu.png",
-    "url": "https://opac.president.ac.id/index.php?p=show_detail&id=25126&keywords=sapu+bersih"
+    "image": "assets/img/a_giant.png",
+    "url": "https://opac.president.ac.id/index.php?p=show_detail&id=18490&keywords="
   },
   {
     "order": 7,
-    "image": "assets/img/student.png",
-    "url": "https://opac.president.ac.id/index.php?p=show_detail&id=24866&keywords=students"
+    "image": "assets/img/an_introduction.png",
+    "url": "https://opac.president.ac.id/index.php?p=show_detail&id=17877&keywords="
   },
   {
     "order": 8,
-    "image": "assets/img/taklukan.png",
-    "url": "https://opac.president.ac.id/index.php?p=show_detail&id=25121&keywords=taklukan+penyakit+dengan"
+    "image": "assets/img/great_again.png",
+    "url": "https://opac.president.ac.id/index.php?p=show_detail&id=19806&keywords=Great+Again+%3A+How+to+Fix+Our+Crippled+America"
   },
   {
     "order": 9,
-    "image": "assets/img/tanaman_obat.png",
-    "url": "https://opac.president.ac.id/index.php?p=show_detail&id=25058&keywords=tanaman+obat"
+    "image": "assets/img/the_mirage.png",
+    "url": "https://opac.president.ac.id/index.php?p=show_detail&id=18345&keywords=the+mirage"
   },
    {
     "order": 10,
-    "image": "assets/img/TOGA.png",
-    "url": "https://opac.president.ac.id/index.php?p=show_detail&id=25120&keywords=TOGA"
+    "image": "assets/img/world_politics.png",
+    "url": "https://opac.president.ac.id/index.php?p=show_detail&id=18677&keywords="
   }
 ]
