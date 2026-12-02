@@ -26,27 +26,27 @@
   },
   {
     "order": 6,
-    "image": "assets/img/a_giant.png",
+    "image": "assets/img/giant.png",
     "url": "https://opac.president.ac.id/index.php?p=show_detail&id=18490&keywords="
   },
   {
     "order": 7,
-    "image": "assets/img/an_introduction.png",
+    "image": "assets/img/neil.png",
     "url": "https://opac.president.ac.id/index.php?p=show_detail&id=17877&keywords="
   },
   {
     "order": 8,
-    "image": "assets/img/great_again.png",
+    "image": "assets/img/trump.png",
     "url": "https://opac.president.ac.id/index.php?p=show_detail&id=19806&keywords=Great+Again+%3A+How+to+Fix+Our+Crippled+America"
   },
   {
     "order": 9,
-    "image": "assets/img/the_mirage.png",
+    "image": "assets/img/mir2.png",
     "url": "https://opac.president.ac.id/index.php?p=show_detail&id=18345&keywords=the+mirage"
   },
    {
     "order": 10,
-    "image": "assets/img/world_politics.png",
+    "image": "assets/img/world_politics2.png",
     "url": "https://opac.president.ac.id/index.php?p=show_detail&id=18677&keywords="
   }
 ]
