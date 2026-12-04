@@ -49,7 +49,7 @@
 
     .reference-text {
     max-width: 500px;
-    margin-left: auto;   /* dorong teks ke kanan */
+    margin-right: auto;  /* dorong kotak ke kiri */
     text-align: left;
 }
 
