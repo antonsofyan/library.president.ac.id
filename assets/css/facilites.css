@@ -1,6 +1,6 @@
 .hero-section {
     background-image: linear-gradient(to bottom right, rgba(139, 0, 0, 0.5), rgba(0, 0, 139, 0.5)),
-    url('/assets/img/facilities/page-top.jpg'); /* Ganti dengan path gambar kamu */
+    url('/assets/img/facilities/fac_new.png'); /* Ganti dengan path gambar kamu */
     background-size: cover;
     background-position: center;
     height: 40vh;
