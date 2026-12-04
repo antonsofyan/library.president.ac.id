@@ -50,7 +50,7 @@
     .reference-text {
     max-width: 500px;
     margin-left: auto;   /* dorong teks ke kanan */
-    text-align: right;
+    text-align: left;
 }
 
 .overlay {
