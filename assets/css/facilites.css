@@ -58,6 +58,7 @@
     max-width: 500px;
     margin-left: auto;   /* dorong ke kanan */
     text-align: right;
+    transform: translateY(40px);   /* ubah angkanya sesuai selera */
 }
 
 /* Reference: teks di KIRI */
