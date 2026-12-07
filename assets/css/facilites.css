@@ -55,7 +55,7 @@
 
 /* Circulation: teks di KANAN */
 .circulation-text {
-    max-width: 500px;
+    max-width: 525px;
     margin-left: auto;   /* dorong ke kanan */
     text-align: right;
     transform: translateY(90px);   /* ubah angkanya sesuai selera */
