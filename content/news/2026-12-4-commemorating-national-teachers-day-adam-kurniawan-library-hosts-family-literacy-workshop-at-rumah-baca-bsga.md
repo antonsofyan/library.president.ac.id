@@ -15,3 +15,5 @@ The training atmosphere grew highly dynamic during the paired role-play session 
 To ensure practical implementation at home, the speaker also shared actionable tips on creating a literacy-friendly home environment. Parents were encouraged to model reading habits daily, arrange accessible and well-lit reading corners, allow children the freedom to choose their own books, and use books as meaningful forms of appreciation.
 
 As a concrete takeaway, each participant filled out a "Rencana Baca Keluarga" (Family Reading Plan) commitment card to establish a consistent 10-to-15-minute daily reading routine at home. Through this initiative, Adam Kurniawan Library aims to strengthen collaboration between the university library, community reading spaces, and families in fostering a generation of curious, empathetic, and lifelong readers. (Laurensius Yoel Fabian)
+
+![Seminar Photo 3](https://library.president.ac.id/assets/img/news/pages-1/tbm2.png)
