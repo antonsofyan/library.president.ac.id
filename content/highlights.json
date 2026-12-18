@@ -1,52 +1,52 @@
 [
    {
     "order": 1,
-    "image": "assets/img/XI1.png",
-    "url": "https://opac.president.ac.id/index.php?p=show_detail&id=25352&keywords=xi+jinping"
+    "image": "assets/img/123.png",
+    "url": "https://opac.president.ac.id/index.php?p=show_detail&id=22581&keywords=Mont-blanc+Love"
   },
   {
     "order": 2,
-    "image": "assets/img/XI2.png",
-    "url": "https://opac.president.ac.id/index.php?p=show_detail&id=25351&keywords=xi+jinping"
+    "image": "assets/img/124.png",
+    "url": "https://opac.president.ac.id/index.php?p=show_detail&id=25494&keywords=The+Legend+of+Sleepy+Hollow+and+Other+Ghostly+Tales"
   },
   {
     "order": 3,
-    "image": "assets/img/XI3.png",
-    "url": "https://opac.president.ac.id/index.php?p=show_detail&id=25350&keywords=xi+jinping"
+    "image": "assets/img/125.png",
+    "url": "https://opac.president.ac.id/index.php?p=show_detail&id=25466&keywords=Mataram%3A+A+Novel+of+Love%2C+Faith+and+Power+in+Early+Java"
   },
   {
     "order": 4,
-    "image": "assets/img/XI4.png",
-    "url": "https://opac.president.ac.id/index.php?p=show_detail&id=25349&keywords=xi+jinping"
+    "image": "assets/img/126.png",
+    "url": "https://opac.president.ac.id/index.php?p=show_detail&id=25492&keywords=The+Divine+Comedy"
   },
   {
     "order": 5,
-    "image": "assets/img/XI5.png",
-    "url": "https://opac.president.ac.id/index.php?p=show_detail&id=25348&keywords=xi+jinping"
+    "image": "assets/img/127.png",
+    "url": "https://opac.president.ac.id/index.php?p=show_detail&id=25493&keywords=The+Thousand+and+One+Ghosts"
   },
   {
     "order": 6,
-    "image": "assets/img/giant.png",
-    "url": "https://opac.president.ac.id/index.php?p=show_detail&id=18490&keywords="
+    "image": "assets/img/128.png",
+    "url": "https://opac.president.ac.id/index.php?p=show_detail&id=23817&keywords=Ther+Melian%3A+Revelation"
   },
   {
     "order": 7,
-    "image": "assets/img/neil.png",
-    "url": "https://opac.president.ac.id/index.php?p=show_detail&id=17877&keywords="
+    "image": "assets/img/129.png",
+    "url": "https://opac.president.ac.id/index.php?p=show_detail&id=25287&keywords=Pop+Goes+the+Weasel"
   },
   {
     "order": 8,
-    "image": "assets/img/trump.png",
-    "url": "https://opac.president.ac.id/index.php?p=show_detail&id=19806&keywords=Great+Again+%3A+How+to+Fix+Our+Crippled+America"
+    "image": "assets/img/130.png",
+    "url": "https://opac.president.ac.id/index.php?p=show_detail&id=14090&keywords=A+Quiver+full+of+Arrows"
   },
   {
     "order": 9,
-    "image": "assets/img/mir2.png",
-    "url": "https://opac.president.ac.id/index.php?p=show_detail&id=18345&keywords=the+mirage"
+    "image": "assets/img/131.png",
+    "url": "https://opac.president.ac.id/index.php?p=show_detail&id=19882&keywords=A+Time+for+Patriots"
   },
    {
     "order": 10,
-    "image": "assets/img/world_politics2.png",
-    "url": "https://opac.president.ac.id/index.php?p=show_detail&id=18677&keywords="
+    "image": "assets/img/132.png",
+    "url": "https://opac.president.ac.id/index.php?p=show_detail&id=19960&keywords=A+Tale+Etched+In+Blood+And+Hard+Black+Pencil"
   }
 ]
